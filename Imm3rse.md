@@ -10,6 +10,6 @@ Imm3rse is on a mission to build a platform which caters to both existing and po
 
 ### LightSpeed Ventures | homepage -> https://lsvp.com/ 
 
-##Co-Development opportunities
+## Co-Development opportunities
 
 ### Remind | homepage -> https://www.remind.com/
