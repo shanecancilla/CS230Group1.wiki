@@ -3,5 +3,6 @@ Our vision for Imm3rse is a company and platform dedicated to creating the most 
 
  # External Opportunities that exist
 
+## Co-Marketing Opportunities 
 
 
