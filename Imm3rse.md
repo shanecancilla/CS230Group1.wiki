@@ -40,5 +40,13 @@ The 2021 conference offers learning sessions, including presentations by thought
 
 # Our Team 
 
+### Omar Abdulaziz
 https://ibb.co/3sZcZHk
+
+### Shane Cancilla
+
+### Anilsha Taveras
+
+### Shanya Mason
+
 
