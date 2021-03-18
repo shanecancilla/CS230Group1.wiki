@@ -40,7 +40,5 @@ The 2021 conference offers learning sessions, including presentations by thought
 
 # Our Team 
 
-![Alt Text](https://imgur.com/a/4DyKR9z "Omar Abdulaziz")
-
-https://imgur.com/a/4DyKR9z
+https://ibb.co/3sZcZHk
 
