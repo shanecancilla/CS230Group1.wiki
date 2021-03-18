@@ -43,6 +43,8 @@ The 2021 conference offers learning sessions, including presentations by thought
 ### Omar Abdulaziz
 https://ibb.co/3sZcZHk
 
+Senior Computer Science student at CSU East Bay. Experience in Education-Rate Federal Subsidiary program. Worked as an AM for Questivity Inc for 4 years. Interest in education and the transformation of the education experience from in-person to online. 
+
 ### Shane Cancilla
 
 ### Anilsha Taveras
