@@ -11,6 +11,12 @@ Imm3rse is on a mission to build a platform which caters to both existing and po
 ### LightSpeed Ventures | homepage -> https://lsvp.com/
 LightSpeed is on a mission "to serve the world’s most extraordinary people who are building tomorrow’s companies today". Lightspeed are a unique investment firm in the sense that they are more inclined to invest in ideas and people with ideas. They are in a way "free-spirited" investors. They are a global investment firm with lot of intrigue for transcendental and revolutionary ideas.
 
+### Firework Ventures | homepage -> https://www.firework.vc/
+
+Firework might be interested in our application given companies that they've already invested in. Like  https://podiumeducation.com/ 
+and https://www.edvo.com/ which are some significantly bright ideas in the EdTech space. 
+
+
 ## Co-Development opportunities
 
 ### Remind | homepage -> https://www.remind.com/
