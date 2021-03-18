@@ -42,4 +42,4 @@ The 2021 conference offers learning sessions, including presentations by thought
 
 ![Omar Abdulaziz](https://imgur.com/a/4DyKR9z)
 
-
+https://imgur.com/a/4DyKR9z
