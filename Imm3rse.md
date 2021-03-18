@@ -14,3 +14,16 @@ LightSpeed is on a mission "to serve the world’s most extraordinary people who
 ## Co-Development opportunities
 
 ### Remind | homepage -> https://www.remind.com/
+
+Remind is a two-way communication application built for instructor-student interaction. With Remind you have access to the students but at the k-12 level , you can also set up a line of communication with the parents. Remind would be utilized as way for students and teachers to communicate and interact outside of class and would also allow teachers and parents to communicate more easily and also maintain familiarity.
+
+## Conferences 
+
+### FetC (Future of Education Technology Conference)-> https://www.fetc.org/
+
+FETC will feature industry experts and leaders, a robust and unrivaled agenda, and an expansive Expo Hall featuring the latest solutions. It’s the place for entire education teams to come together and learn the latest on ed tech, build a community of dedicated peers, and gain ideas to achieve classroom, school and districtwide technology goals
+
+
+
+
+
