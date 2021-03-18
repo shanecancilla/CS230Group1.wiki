@@ -38,4 +38,8 @@ FETC will feature industry experts and leaders, a robust and unrivaled agenda, a
 ### DT&L Conference (The Distance Teaching & Learning Conference) | homepage -> https://dtlconference.wisc.edu/
 The 2021 conference offers learning sessions, including presentations by thought leaders, practitioners, and designers from institutions around the world. Get inspired by new ideas in online education. Discover exciting research, innovative teaching tools, and cutting-edge learning technologies. Network and brainstorm with colleagues who share your passion. You will leave inspired, refreshed and ready to apply new ideas in your learning environment.
 
+# Our Team 
+
+![Omar Abdulaziz](https://imgur.com/a/4DyKR9z)
+
 
