@@ -46,6 +46,9 @@ https://ibb.co/3sZcZHk
 Senior Computer Science student at CSU East Bay. Experience in Education-Rate Federal Subsidiary program. Worked as an AM for Questivity Inc for 4 years. Interest in education and the transformation of the education experience from in-person to online. 
 
 ### Shane Cancilla
+/Users/shanecancilla/Downloads/Documents/CSUEB Baseball/Profile Photo.png
+
+Sophomore Computer Science student and baseball player at CSUEB. Interned at Western Digital for 3 months as a floor operator. Interest in data analytics as a tool for performance enhancement in sports and education.
 
 ### Anilsha Taveras
 
