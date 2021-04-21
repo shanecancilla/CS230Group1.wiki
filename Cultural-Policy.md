@@ -1,6 +1,3 @@
-
-# Cultural Policy
-
 ### Core Values
 The basis of our company is to create an environment for students online that is as, or more, enriching and immersive as in person learning. Our goal is to be the number one online option educators can provide, and an option that is caring and understanding to the struggles and challenges of both students and teachers. As a whole, we strive to be the platform that generates excitement, ambition, and curiosity in our students, all while making our online learning format as easy and intuitive as it’s meant to be.
 
