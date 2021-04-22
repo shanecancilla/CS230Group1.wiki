@@ -74,6 +74,9 @@ ClassVR is a similar Online educating platform that fills the physical distance 
 ## How we Stand Apart
 Using VR, we are providing a completely virtual educating experience.
 
+## Our Slogan
+Online schooling platform that provides VR lab simulations and lesson plans.
+
 # Cultural Policy
 
 ### Core Values
