@@ -71,7 +71,7 @@ ClassVR is a similar Online educating platform that fills the physical distance 
 * Engagement can be measured by  how administrators use the platform (Technical help, etc)
 * Platform traffic can be measured by what tools educators implement into their curriculums (VR lab simulation, etc.) 
 
-** How we Stand Apart
+## How we Stand Apart
 Using VR, we are providing a completely virtual educating experience.
 
 # Cultural Policy
