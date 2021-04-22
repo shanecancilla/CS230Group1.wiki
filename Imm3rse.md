@@ -64,9 +64,16 @@ ClassVR is a similar Online educating platform that fills the physical distance 
 
 ## Key Milestones | OKR's
 * On-platform Engagement for administrators
-* Platform traffic how much of the platform is being used by both teachers and students
+* Platform traffic i.e how much of the platform is being used by both teachers and students
 * Create a sales funnel to increase licensing agreements 
- 
+
+## Measuring Success 
+* Engagement can be measured by  how administrators use the platform (Technical help, etc)
+* Platform traffic can be measured by what tools educators implement into their curriculums (VR lab simulation, etc.) 
+
+** How we Stand Apart
+Using VR, we are providing a completely virtual educating experience.
+
 # Cultural Policy
 
 ### Core Values
