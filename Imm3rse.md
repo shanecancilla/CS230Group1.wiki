@@ -62,7 +62,10 @@ Junior Computer Science student at CSU East Bay. Interest in Cybersecurity as a 
 
 ClassVR is a similar Online educating platform that fills the physical distance between educators and learners. With VR, distance learning tools put educators and students together in the same space and students on the same track for success. Educators can create virtual experiences tailored to their lesson plans. To maximize our startup’s potential, we need to give both educators and learners the ability to tailor their experience. ClassVR caters a majority of their platform features to educators, to compete we need to provide the same features for students. Learners should be able to manage how they learn also.
 
-
+## Key Milestones | OKR's
+* On-platform Engagement for administrators
+* Platform traffic how much of the platform is being used by both teachers and students
+* Create a sales funnel to increase licensing agreements 
  
 # Cultural Policy
 
