@@ -1,5 +1,16 @@
 ## Core Items
 
+###1. Support students in the pursuit of academic excellence
+The platform of our company has been built on this ideal and will continue to strive for it. While the fancy advancements of VR and other technologies aim to aid students and teachers to create a greater learning environment, it is important that we not lose site of this goal. Our software is powerful, and we must make sure that it is targeted towards the benefit of education at all levels.
+
+###2. Uphold academic honesty
+Academic dishonesty has been a battle within education since its beginning, and with online learning, there are new avenues in which cheating and plagiarism can be used. That is why our company is dedicated to narrowing and thwarting these avenues of dishonesty, as to create a fair and true platform for learning. Through lockdown browsers, video chat, or otherwise, our program will continue to adjust to the attempts of academic dishonesty.
+
+###3. Insure the privacy of our users
+Many students, as well as teachers, trust us with information that enhances the quality of our experience. Whether it be grades, emails, or personal data, this trust is not to be taken for granted. Our department understands the importance of protection of this data, and equip our product to do just that. No matter what the information, Imm3rse will insure its privacy.
+
+###4. Insure the mental health of our users
+While our product aims to create a more immersive and connecting platform for students and educators, the mental health of youth in this country continues to dwindle. Learning is never possible if students continue to struggle with personal issues. To provide a healthy and safe place for our students, we want to do all we can to help them overcome these struggles. Through online councilors and support groups, as well as providing avenues for in person support, students can get the help they need, privately and consistently. The health and safety of our users will always come first at Imm3rse.
 
 
 
