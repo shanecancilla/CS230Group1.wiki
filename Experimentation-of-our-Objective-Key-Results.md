@@ -1,7 +1,5 @@
-# Experimentation of our Objective-Key Results
 
-
-If we  have objectives that we wish to fulfill, we need to be able to experiment and test our ability to achieve these objectives. Here are our experiments we created to test our objectives mentioned in our Business Plan:
+## If we  have objectives that we wish to fulfill, we need to be able to experiment and test our ability to achieve these objectives. Here are our experiments we created to test our objectives mentioned in our Business Plan:
 
 
 
