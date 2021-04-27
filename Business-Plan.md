@@ -14,7 +14,7 @@ Imm3rse is on a mission to build a platform which caters to both existing and po
 ## Funding Opportunities
 
 ### LightSpeed Ventures | homepage -> https://lsvp.com/
-LightSpeed is on a mission "to serve the world’s most extraordinary people who are building tomorrow’s companies today". Lightspeed are a unique investment firm in the sense that they are more inclined to invest in ideas and people with ideas. They are in a way "free-spirited" investors. They are a global investment firm with lot of intrigue for transcendental and revolutionary ideas.
+LightSpeed is on a mission "to serve the world’s most extraordinary people who are building tomorrow’s companies today". Lightspeed are a unique investment firm in the sense that they are more inclined to invest in ideas and people with ideas. They are in a way "free-spirited" investors. They are a global investment firm with lot of intrigue for transcendental and revolutionary ideas. Companies that work with Lightspeed are afforded numerous value-added benefits. Through the CIO Forum for example, founders have access to executive insights and networking opportunities. The talent team offers recruiting services and matchmaking expertise. They also provide support founders and their teams on marketing and communications strategies, helping architect their narrative, from brand ideation to IPO planning.
 
 ### Firework Ventures | homepage -> https://www.firework.vc/
 
