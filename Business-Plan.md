@@ -63,11 +63,9 @@ http://ibb.co/qdN5qb8
 
 Junior Computer Science student at CSU East Bay. Interest in Cybersecurity as a means for people to keep their data safe online.
 ### Shanya Mason
+https://ibb.co/FV88VB7
 
-
-
-
-
+Junior Computer Science student at CSU East Bay. Interest in Information Technology and technical systems as a means to resolve business and organizational problems
 
 
 # Strategy
