@@ -1,5 +1,5 @@
 
-## If we  have objectives that we wish to fulfill, we need to be able to experiment and test our ability to achieve these objectives. Here are our experiments we created to test our objectives mentioned in our Business Plan:
+## If we  have objectives that we wish to fulfill, we need to be able to experiment and test our ability to achieve these objectives. Here are our experiments we created to test our objectives mentioned in our [_Business Plan_](https://github.com/shanecancilla/CS230Group1/wiki/Business-Plan):
 
 
 
