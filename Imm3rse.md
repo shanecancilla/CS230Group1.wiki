@@ -76,7 +76,7 @@ We at Imm3rse are focused on measuring our success for years to come. To make su
 
 ### _Promote our services to create virtual traffic_
 
-If we want to become a successful company, we must have the ability to attract consumers to our services. In the next three to five years, we aim to partner with at least ten educational institutions and offer exclusive learning opportunities for its students. We also want to be able to promote our platform on YouTube, producing over 100,000 views on our videos. Finally, we wish to land in three technological articles, showcasing the future of online education.
+If we want to become a successful company, we must have the ability to attract consumers to our services. In the next year, we aim to partner with at least five educational institutions and offer exclusive learning opportunities for its students. We also want to be able to promote our platform on YouTube, producing over 100,000 views on our videos. Finally, we wish to land in three technological articles, showcasing the future of online education.
 
 ### _Engage our administrators and staff_
 
